@@ -1,0 +1,134 @@
+:root {
+    color-scheme: dark;
+    font: 100% / 1.5 system-ui, sans-serif;
+    color: #f7f1e6;
+    background: #15101e;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top right, #42285c, transparent 65%);
+}
+
+.game {
+    max-width: 45rem;
+    margin: auto;
+    padding: clamp(1.25rem, 5vw, 3.5rem);
+}
+
+a { color: #dcc5ff; }
+.back-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+.back-link { text-underline-offset: .25em; }
+header { margin: 2rem 0; }
+
+h1 {
+    margin: 0;
+    font-size: clamp(2.6rem, 9vw, 5rem);
+    line-height: .98;
+    letter-spacing: -.06em;
+}
+
+h1 span {
+    display: block;
+    color: #ffce78;
+}
+
+header p { color: #d9ccdf; }
+
+.round {
+    padding: clamp(1.2rem, 4vw, 2rem);
+    border: 1px solid #715987;
+    border-radius: 1.4rem;
+    background: #241a30;
+}
+
+.round-number {
+    margin: 0;
+    color: #dcc5ff;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.clue {
+    margin: 1.2rem 0 .75rem;
+    padding-left: 1rem;
+    border-left: 3px solid #ffce78;
+    font: italic clamp(1.5rem, 5vw, 2.4rem) / 1.25 Georgia, serif;
+}
+
+.hint {
+    margin: 0 0 1.2rem;
+    color: #dcc5ff;
+}
+
+label {
+    display: block;
+    margin-bottom: .35rem;
+    font-weight: 600;
+}
+
+.guess-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .65rem;
+}
+
+input, button {
+    padding: .75rem .9rem;
+    border-radius: .55rem;
+    font: inherit;
+}
+
+input {
+    flex: 1 1 13rem;
+    min-width: 0;
+    border: 1px solid #8d75a1;
+    background: #15101e;
+    color: inherit;
+}
+
+button {
+    border: 0;
+    background: #ffce78;
+    color: #21132a;
+    font-weight: 750;
+    cursor: pointer;
+}
+
+button:hover { background: #ffe3ac; }
+:focus-visible { outline: 3px solid #dcc5ff; outline-offset: 3px; }
+#feedback:empty { margin: 0; }
+#feedback { color: #ffce78; }
+#feedback.correct { color: #b9f4c9; }
+
+figure {
+    width: min(100%, 24rem);
+    margin: 1rem 0;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 28%;
+    border: 2px solid #ffce78;
+    border-radius: .75rem;
+}
+
+figcaption { font-size: .8rem; margin-top: .4rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+    figure { animation: reveal .35s ease-out; }
+}
+
+@keyframes reveal {
+    from { opacity: 0; transform: translateY(.5rem); }
+}

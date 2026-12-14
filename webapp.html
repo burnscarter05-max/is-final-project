@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Name That Kanye Song</title>
+    <link rel="stylesheet" href="css/webapp.css">
+    <script src="js/kanye-songs.js" defer></script>
+    <script src="js/webapp.js" defer></script>
+</head>
+<body>
+    <main class="game">
+        <nav class="back-links" aria-label="Website navigation">
+            <a class="back-link" href="index.html">← Back to Home</a>
+            <a class="back-link" href="fromscratch.html">Scratch Page</a>
+        </nav>
+        <header>
+            <h1>Name That <span>Kanye Song</span></h1>
+            <p>Guess five song titles from a shuffled pool of 150 Kanye tracks.</p>
+        </header>
+
+        <section class="round" aria-label="Song quiz">
+            <p id="round-number" class="round-number"></p>
+            <p id="clue" class="clue"></p>
+            <p id="hint" class="hint"></p>
+
+            <form id="guess-form">
+                <label for="guess">Song title</label>
+                <div class="guess-controls">
+                    <input id="guess" type="text" placeholder="Type your guess" autocomplete="off" required>
+                    <button type="submit">Check answer</button>
+                </div>
+            </form>
+
+            <p id="feedback" role="status" aria-atomic="true"></p>
+            <figure id="reward" hidden>
+                <img src="assets/img/kanye-west-tribeca.jpg" width="699" height="900" alt="Kanye West wearing sunglasses at the Tribeca Film Festival">
+                <figcaption><a href="https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival-2_(cropped).jpg">Photo by David Shankbone</a></figcaption>
+            </figure>
+            <button id="next" type="button" hidden>Next song</button>
+        </section>
+    </main>
+</body>
+</html>
